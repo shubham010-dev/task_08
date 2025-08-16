@@ -47,7 +47,7 @@ The page includes a navbar, blog post cards, and a footer with social icons.
 ## 📂 Project Structure  
 
 ```bash
-bootstrap-blog/
+task_08/
 │
 ├── index.html   # Main HTML file
 └── README.md    # Project documentation
