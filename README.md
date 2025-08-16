@@ -73,7 +73,7 @@ That’s it ✅ You’ll see a responsive blog layout.
 ### With Footer
 ![Desktop Screenshot](screenshot-laptop2.png)
 
-### 📱 Mobile View  
+### 📱 Mobile View  (with navbar, cards)
 ![Mobile Screenshot](screenshot-mobile1.png) 
 ---
 ### With Footer
